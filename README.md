@@ -1,3 +1,4 @@
+
 # 📚 NoteShare — Notes Sharing Platform
 
 A fully functional notes-sharing web app built with **PHP + MySQL + Vanilla JS**.
@@ -186,3 +187,4 @@ Visit: **http://localhost/noteshare/frontend/index.php**
 | Upload not working       | Check `uploads/` folder exists and is writable (chmod 755)   |
 | 404 on pages             | Make sure you copied to htdocs and Apache is running         |
 | Session not working      | Ensure `session.start()` isn't called twice                  |
+# noteshare
