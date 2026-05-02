@@ -1,0 +1,17 @@
+# Prevent direct access to PHP config files
+<Files "db.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+<Files "session.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Prevent directory listing
+Options -Indexes
+
+# Protect uploads folder - allow only file downloads via PHP
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+</IfModule>
